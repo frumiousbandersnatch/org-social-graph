@@ -1,0 +1,31 @@
+#+title: org-social-graph
+
+- org-social :: a social media / microblog network
+- org-social-graph :: a graph representation of the network
+
+* No install
+
+#+begin_example
+uv run --with git+https://github.com/frumiousbandersnatch/org-social-graph org-social-graph --help
+#+end_example
+
+* Install
+
+#+begin_example
+uv tool install git+https://github.com/frumiousbandersnatch/org-social-graph
+org-social-graph --help
+#+end_example
+
+* Run
+
+For now, the ~org-social-graph~ program has two main commands:
+
+- spider :: walk the network to form a graph
+- tran :: transform a graph
+
+Example:
+
+#+begin_example
+org-social-graph spider -o osg.db 'http://sobrieti.bot.nu/~frumious/social.org'
+org-social-graph tran -o osg.svg osg.db
+#+end_example

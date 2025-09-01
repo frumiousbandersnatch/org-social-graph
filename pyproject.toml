@@ -1,0 +1,24 @@
+[project]
+name = "org-social-graph"
+version = "0.1.0"
+description = "Represent the org-social network as a graph"
+readme = {file = "README.org", content-type = "text/org"}
+authors = [
+    { name = "Frumious Bandersnatch", email = "frumious.irc@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "click>=8.2.1",
+    "networkx>=3.5",
+    "pygraphviz>=1.14",
+]
+[project.license]
+file = "LICENSE"
+
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project.scripts]
+org-social-graph = "org_social_graph.__main__:cli"
